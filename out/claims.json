@@ -1,0 +1,29 @@
+{
+  "submission_id": "SUB-20261206-QQ724OJP",
+  "team": "Tim Muhammad Rossi Ramadhan",
+  "seed_domain": "qq724ojp.com",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T23:35:22+07:00",
+  "claims": [
+    {
+      "item_code": "EVID_BASIC",
+      "evidence_page": 2
+    },
+    {
+      "item_code": "EVID_KEYWORD",
+      "evidence_page": 3
+    }
+  ],
+  "cluster_claim": [],
+  "tools_used": [
+    "python-requests",
+    "selenium",
+    "crt.sh",
+    "dnspython",
+    "networkx"
+  ],
+  "ai_used": [
+    "Pemanggilan API Netra (deepseek/deepseek-v4.1-flash:uncensored via api.netraruntime.com) dicoba melalui run_hunt.py --use-netra, namun API mengembalikan 403 (key belum memiliki akses Uncensored) dan 402 (insufficient credit) pada deepseek/deepseek-v4.1-flash; kategori & bukti diverifikasi manual oleh tim."
+  ],
+  "contact": "muhammadrossiramadhan@gmail.com"
+}

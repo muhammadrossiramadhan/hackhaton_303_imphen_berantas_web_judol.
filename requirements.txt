@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+tldextract
+dnspython
+mmh3
+networkx
+selenium
+webdriver-manager
+pillow

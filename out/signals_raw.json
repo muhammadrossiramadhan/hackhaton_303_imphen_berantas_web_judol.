@@ -1,0 +1,35 @@
+{
+  "qq724ojp.com": {
+    "domain": "qq724ojp.com",
+    "checked_at": "2026-12-06T23:34:38+07:00",
+    "reachable": true,
+    "status_code": 200,
+    "server_header": "cloudflare",
+    "keywords_found": [
+      "deposit",
+      "withdraw"
+    ],
+    "trackers": {},
+    "payment_hints": {},
+    "favicon_hash": -249294412,
+    "open_paths": {},
+    "mirror_candidates": [],
+    "looks_like_spa": true,
+    "js_rendered": true,
+    "dns": {
+      "a": [
+        "172.67.182.176",
+        "104.21.40.84"
+      ],
+      "ns": [
+        "itzel.ns.cloudflare.com.",
+        "yisroel.ns.cloudflare.com."
+      ]
+    },
+    "san": [],
+    "ns": [
+      "itzel.ns.cloudflare.com.",
+      "yisroel.ns.cloudflare.com."
+    ]
+  }
+}

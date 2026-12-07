@@ -1,0 +1,41 @@
+# ==========================================================
+# .gitignore — Proyek OSINT Toolkit (Tim Muhammad Rossi Ramadhan)
+# File utama tetap ter-track:
+#   run_hunt.py, scanner.py, cluster_score.py, screenshot.py,
+#   netra_ai.py, requirements.txt, README.md, out/
+# ==========================================================
+
+# --- Kredensial & Akses API (termasuk NETRA_API_KEY) ---
+.env
+.env.*
+!.env.example
+*netra*key*
+*api_key*
+*apikey*
+*secret*
+*token*
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+*.key
+*.pem
+*.p12
+*.pfx
+
+# --- Cache Python & Virtual Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# --- Selenium / WebDriver & Log ---
+.wdm/
+chromedriver*
+*.log
+
+# --- File Sistem OS ---
+.DS_Store
+Thumbs.db
